@@ -31,7 +31,7 @@ tab_chat, tab_settings = st.tabs(
 )
 
 
-with tab_settings:
+with tab_settings
 
     st.subheader("Groq Configuration")
 
